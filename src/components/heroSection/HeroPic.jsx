@@ -13,7 +13,7 @@ const HeroPic = () => {
     >
       <img
         src="../../public/images/HexaPic.png"
-        alt="Abdelrahman Qassem"
+        alt="Siddhartha Saxena"
         className="max-h-[450px] w-auto"
       />
 
@@ -25,3 +25,4 @@ const HeroPic = () => {
 };
 
 export default HeroPic;
+
